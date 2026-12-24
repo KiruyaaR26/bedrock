@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24 23:59:00 +0700
+date: 2026-12-24T23:59:00+07:00
 feat:
   file: ""
   desc: ""
@@ -10,15 +10,15 @@ draft: true
 title: "صدور نواة لينكس رادوفا رسميًا جامعةً بين تحسينات الأداء والأمان وحوسبة الذكاء الاصطناعي"
 terms: "النواة"
 issue:
-- "النواة"
-- "linux-tkg"
-- "الأمان"
-- "حوسبة الذكاء الاصطناعي"
+  - "النواة"
+  - "linux-tkg"
+  - "الأمان"
+  - "حوسبة الذكاء الاصطناعي"
 owner: 
-- "muhammad-ridho-nur-islam"
-- "muhammad-suyuthi-alkautsar"
-modified: 2026-12-24 23:59:00 +0700
-published: 2026-12-24 23:59:00 +0700
+  - "muhammad-ridho-nur-islam"
+  - "muhammad-suyuthi-alkautsar"
+modified: 2026-12-24T23:59:00+07:00
+published: 2026-12-24T23:59:00+07:00
 description: "تعتمد لينكس رادوفا على Linux-tkg مع الإصدار 7.3.2 من المصدر الرئيسي لنواة لينكس، وقد صدرت مع توزيعة رادوفا عبر مستودع SourceForge."
 ---
 

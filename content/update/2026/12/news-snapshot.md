@@ -15,8 +15,8 @@ issue:
   - "snapper"
   - "system recovery"
 owner:
-- "sultan-fajar-ramadhan"
-- "muhammad-ridho-nur-islam"
+  - "sultan-fajar-ramadhan"
+  - "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Radova Linux includes native snapshot features with Btrfs Assistant as the graphical interface and Snapper as the backend."

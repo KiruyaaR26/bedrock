@@ -15,8 +15,8 @@ issue:
   - "desktop shell"
   - "rebranding"
 owner: 
-- "muhammad-haydar"
-- "muhammad-ridho-nur-islam"
+  - "muhammad-haydar"
+  - "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Radova introduces Lumora-Shell, a custom desktop shell based on Noctalia featuring a redesigned status bar and a dock."

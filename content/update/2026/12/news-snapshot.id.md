@@ -15,8 +15,8 @@ issue:
   - "snapper"
   - "pemulihan sistem"
 owner:
-- "sultan-fajar-ramadhan"
-- "muhammad-ridho-nur-islam"
+  - "sultan-fajar-ramadhan"
+  - "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Radova Linux menyertakan fitur snapshot bawaan dengan Btrfs Assistant sebagai antarmuka grafis dan Snapper sebagai backend."

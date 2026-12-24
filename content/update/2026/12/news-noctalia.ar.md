@@ -10,14 +10,14 @@ draft: true
 title: "رادوفا لينكس تقدم واجهة سطح المكتب المخصصة Lumora-Shell المبنية على أساس Noctalia"
 terms: "سطح المكتب"
 issue:
-- "noctalia"
-- "lumora-shell"
-- "غلاف سطح المكتب"
-- "إعادة بناء الهوية"
+  - "noctalia"
+  - "lumora-shell"
+  - "غلاف سطح المكتب"
+  - "إعادة بناء الهوية"
 owner: 
-- "muhammad-haydar"
-- "muhammad-ridho-nur-islam"
-- "muhammad-suyuthi-alkautsar"
+  - "muhammad-haydar"
+  - "muhammad-ridho-nur-islam"
+  - "muhammad-suyuthi-alkautsar"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "تقدم رادوفا غلاف سطح المكتب المخصص Lumora-Shell المبني على أساس Noctalia مع شريط حالة معاد ترتيبه وميزة شريط الإرساء."

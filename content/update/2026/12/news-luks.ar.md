@@ -10,14 +10,14 @@ draft: true
 title: "رادوفا لينكس تشفر القرص بتقنية LUKS2 تلقائيًا أثناء التثبيت"
 terms: "الأمان"
 issue:
-- "luks2"
-- "تشفير القرص"
-- "برنامج التثبيت"
-- "أمان البيانات"
+  - "luks2"
+  - "تشفير القرص"
+  - "برنامج التثبيت"
+  - "أمان البيانات"
 owner:
-- "dimas-yoga-irtanto"
-- "muhammad-ridho-nur-islam"
-- "muhammad-suyuthi-alkautsar"
+  - "dimas-yoga-irtanto"
+  - "muhammad-ridho-nur-islam"
+  - "muhammad-suyuthi-alkautsar"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "تضيف رادوفا لينكس دعم تقنية LUKS2 المدمجة في برنامج التثبيت، بحيث يعمل تشفير القرص تلقائيًا منذ التثبيت."
