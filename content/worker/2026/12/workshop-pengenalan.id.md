@@ -7,12 +7,12 @@ meta:
   file: "image.webp"
   desc: "Banner Training Instalasi Radova Linux"
 term: linux
-date: 2026-12-28T15:00:00+07:00
+date: 2026-12-24T15:00:00+07:00
 draft: false
 detail:
   seats: 8
-  start: 2026-12-28T15:00:00+07:00
-  close: 2026-12-28T18:00:00+07:00
+  start: 2026-12-24T15:00:00+07:00
+  close: 2026-12-24T18:00:00+07:00
   label: "Workshop Online"
   level: "Pemula"
   certs: Peserta
@@ -45,7 +45,7 @@ enroll:
   apis: https://api.google.form.com/apalahs
   start: 2026-12-25T16:00:00+07:00
   close: 2026-12-27T22:00:00+07:00
-  price: gratis
+  price: 0
 Description: "Pelajari cara mengunduh, membuat media bootable, mempartisi disk Btrfs, hingga menginstal dan mengonfigurasi Radova Linux secara praktis dari nol."
 ---
 
