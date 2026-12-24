@@ -21,7 +21,7 @@ lead_1:
     lead_bold: ما من مخطط واحد
     lead_base: يناسب كل احتياج
     head: انطلق في الرحلة
-    iter: "01"
+    iter: "02"
     foot: SYS // INIT 5
 rail_1:
   items:
