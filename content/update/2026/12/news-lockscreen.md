@@ -6,7 +6,7 @@ feat:
 meta:
   file: "lockscreen.png"
   desc: "lockscreen radova"
-draft: true
+draft: false
 title: "Radova Linux redesigns login and lock screen to match its design guidelines"
 terms: "Desktop"
 issue:

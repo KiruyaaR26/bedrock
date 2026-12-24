@@ -6,7 +6,7 @@ feat:
 meta:
   file: "luks.png"
   desc: "luks radova"
-draft: true
+draft: false
 title: "رادوفا لينكس تشفر القرص بتقنية LUKS2 تلقائيًا أثناء التثبيت"
 terms: "الأمان"
 issue:

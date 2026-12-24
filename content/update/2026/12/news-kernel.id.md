@@ -6,7 +6,7 @@ feat:
 meta:
   file: "kernel.png"
   desc: "kernel radova"
-draft: true
+draft: false
 title: "Kernel Linux Radova resmi dirilis, gabungkan optimasi performa, keamanan, dan komputasi AI"
 terms: "Kernel"
 issue:

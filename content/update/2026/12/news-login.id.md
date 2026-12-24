@@ -6,7 +6,7 @@ feat:
 meta:
   file: "login.png"
   desc: "login radova"
-draft: true
+draft: false
 title: "Radova Linux hadirkan tampilan login lebih personal dengan Noctalia Greeter"
 terms: "Desktop"
 issue:

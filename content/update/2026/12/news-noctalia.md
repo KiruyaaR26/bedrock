@@ -6,7 +6,7 @@ feat:
 meta:
   file: "noctalia.png"
   desc: "noctalia radova"
-draft: true
+draft: false
 title: "Radova Linux introduces Lumora-Shell, a custom desktop interface based on Noctalia"
 terms: "Desktop"
 issue:

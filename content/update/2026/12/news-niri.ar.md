@@ -6,7 +6,7 @@ feat:
 meta:
   file: "niri-scrollable-tiling.png"
   desc: "لافتة لبيئة Niri لسطح المكتب بنظام التبليط القابل للتمرير في نظام رادوفا"
-draft: true
+draft: false
 title: "رادوفا لينكس تعتمد Niri بيئةً لسطح المكتب"
 terms: "سطح المكتب"
 issue:

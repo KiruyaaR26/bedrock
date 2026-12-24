@@ -6,7 +6,7 @@ feat:
 meta:
   file: "fastfetch.png"
   desc: "fastfetch radova"
-draft: true
+draft: false
 title: "Radova kustomisasi logo Fastfetch dengan ASCII berwarna merah"
 terms: "Terminal"
 issue:

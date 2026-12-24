@@ -6,7 +6,7 @@ feat:
 meta:
   file: "zsh.png"
   desc: "Thumbnail of the Zsh terminal with Oh My Zsh"
-draft: true
+draft: false
 title: "رادوفا لينكس تقدم استعادة النظام عبر Btrfs Assistant و Snapper"
 terms: "النظام"
 issue:

@@ -6,7 +6,7 @@ feat:
 meta:
   file: "luks.png"
   desc: "luks radova"
-draft: true
+draft: false
 title: "Radova Linux enkripsi disk LUKS2 secara otomatis saat instalasi"
 terms: "Keamanan"
 issue:

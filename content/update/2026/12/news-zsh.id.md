@@ -6,7 +6,7 @@ feat:
 meta:
   file: "zsh.png"
   desc: "Banner terminal Zsh dengan Oh My Zsh"
-draft: true
+draft: false
 title: "Radova Linux memakai Zsh dengan tema strug dari Oh My Zsh"
 terms: "Terminal"
 issue:

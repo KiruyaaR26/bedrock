@@ -6,7 +6,7 @@ feat:
 meta:
   file: "niri-scrollable-tiling.png"
   desc: "Niri banner, scrollable tiling desktop on Radova OS"
-draft: true
+draft: false
 title: "Radova Linux adopts Niri as its desktop environment"
 terms: "Desktop"
 issue:

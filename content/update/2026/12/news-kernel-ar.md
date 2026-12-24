@@ -6,7 +6,7 @@ feat:
 meta:
   file: ""
   desc: ""
-draft: true
+draft: false
 title: "صدور نواة لينكس رادوفا رسميًا جامعةً بين تحسينات الأداء والأمان وحوسبة الذكاء الاصطناعي"
 terms: "النواة"
 issue:

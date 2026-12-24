@@ -6,7 +6,7 @@ feat:
 meta:
   file: "noctalia.png"
   desc: "noctalia radova"
-draft: true
+draft: false
 title: "Radova Linux hadirkan Lumora-Shell, antarmuka desktop kustom berbasis Noctalia"
 terms: "Desktop"
 issue:

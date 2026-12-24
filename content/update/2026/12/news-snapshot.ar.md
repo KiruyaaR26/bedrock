@@ -6,7 +6,7 @@ feat:
 meta:
   file: "snapshot.png"
   desc: "snapshot radova"
-draft: true
+draft: false
 title: "رادوفا لينكس تقدم استعادة النظام عبر Btrfs Assistant و Snapper"
 terms: "النظام"
 issue:

@@ -6,7 +6,7 @@ feat:
 meta:
   file: "noctalia.png"
   desc: "noctalia radova"
-draft: true
+draft: false
 title: "رادوفا لينكس تقدم واجهة سطح المكتب المخصصة Lumora-Shell المبنية على أساس Noctalia"
 terms: "سطح المكتب"
 issue:

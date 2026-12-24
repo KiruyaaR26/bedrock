@@ -6,7 +6,7 @@ feat:
 meta:
   file: "fastfetch.png"
   desc: "fastfetch radova"
-draft: true
+draft: false
 title: "Radova customizes Fastfetch logo with red ASCII art"
 terms: "Terminal"
 issue:

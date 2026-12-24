@@ -6,7 +6,7 @@ feat:
 meta:
   file: "snapshot.png"
   desc: "snapshot radova"
-draft: true
+draft: false
 title: "Radova Linux introduces system recovery through Btrfs Assistant and Snapper"
 terms: "System"
 issue:

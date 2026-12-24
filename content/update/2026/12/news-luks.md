@@ -6,7 +6,7 @@ feat:
 meta:
   file: "luks.png"
   desc: "luks radova"
-draft: true
+draft: false
 title: "Radova Linux automatically enables LUKS2 disk encryption during installation"
 terms: "Security"
 issue:

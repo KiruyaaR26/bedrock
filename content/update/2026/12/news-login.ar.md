@@ -6,7 +6,7 @@ feat:
 meta:
   file: "login.png"
   desc: "login radova"
-draft: true
+draft: false
 title: "رادوفا لينكس تقدم مظهر تسجيل دخول بطابع شخصي أكبر عبر أداة Noctalia Greeter"
 terms: "سطح المكتب"
 issue:

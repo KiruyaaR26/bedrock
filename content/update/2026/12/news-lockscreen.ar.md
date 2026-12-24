@@ -6,7 +6,7 @@ feat:
 meta:
   file: "lockscreen.png"
   desc: "lockscreen radova"
-draft: true
+draft: false
 title: "رادوفا لينكس تجري تجديدًا شاملًا لمظهر شاشة تسجيل الدخول وشاشة القفل وفق إرشادات التصميم"
 terms: "سطح المكتب"
 issue:
