@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24 23:59:00 +0700
+date: 2026-12-24T23:59:00+07:00
 feat:
   file: "niri-scrollable-tiling.png"
   desc: "صورة مصغرة لبيئة Niri بنظام التبليط القابل للتمرير في نظام رادوفا"
@@ -14,9 +14,12 @@ issue:
 - "wayland"
 - "التبليط القابل للتمرير"
 - "بيئة سطح المكتب"
-owner: "Muhammad Rafly"
-modified: 2026-12-24 23:59:00 +0700
-published: 2026-12-24 23:59:00 +0700
+owner:
+- "muhammad-rafly"
+- "muhammad-ridho-nur-islam"
+- "muhammad-suyuthi-alkautsar"
+modified: 2026-12-24T23:59:00+07:00
+published: 2026-12-24T23:59:00+07:00
 description: "وقع الاختيار على Niri لأنه أسرع من Hyprland ويرتب النوافذ إلى الجانب ويوفر اختصارات لفتح التطبيقات."
 ---
 

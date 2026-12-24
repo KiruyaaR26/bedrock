@@ -1,5 +1,5 @@
 ---
-date: 2026-12-11T07:00:00
+date: 2026-12-24T00:59:00+07:00
 feat:
   file: "zsh.png"
   desc: "Thumbnail terminal Zsh dengan Oh My Zsh"
@@ -14,9 +14,11 @@ issue:
   - "oh my zsh"
   - "strug"
   - "terminal"
-owner: "Muhammad Rafly"
-modified: 2026-12-11T07:00:00
-published: 2026-12-11T07:00:00
+owner:
+- "muhammad-rafly"
+- "muhammad-ridho-nur-islam"
+modified: 2026-12-24T23:59:00+07:00
+published: 2026-12-24T23:59:00+07:00
 description: "Zsh dipilih karena auto completion-nya lebih pintar, temanya banyak, dan tampilannya lebih keren serta bebas disesuaikan."
 ---
  

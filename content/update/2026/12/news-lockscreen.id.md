@@ -1,11 +1,11 @@
 ---
-date: 2026-12-11T07:00:00
+date: 2026-12-24T23:59:00+07:00
 feat:
-  file: ""
-  desc: ""
+  file: "lockscreen.png"
+  desc: "lockscreen radova"
 meta:
-  file: ""
-  desc: ""
+  file: "lockscreen.png"
+  desc: "lockscreen radova"
 draft: true
 title: "Radova Linux rombak tampilan login dan lockscreen sesuai pedoman desain"
 terms: "Desktop"
@@ -14,9 +14,11 @@ issue:
   - "login"
   - "design guideline"
   - "antarmuka"
-owner: "Sultan Fajar Ramadhan"
-modified: 2026-12-11T07:00:00
-published: 2026-12-11T07:00:00
+owner:
+- "sultan-fajar-ramadhan"
+- "muhammad-ridho-nur-islam"
+modified: 2026-12-24T23:59:00+07:00
+published: 2026-12-24T23:59:00+07:00
 description: "Layar login dan lockscreen Radova Linux dirombak: sudut membulat diseragamkan, elemen kartu dihapus, dan widget waktu serta tanggal baru ditambahkan."
 ---
  

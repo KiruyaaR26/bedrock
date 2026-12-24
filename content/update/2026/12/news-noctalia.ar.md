@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24 23:59:00 +0700
+date: 2026-12-24T23:59:00+07:00
 feat:
-  file: ""
-  desc: ""
+  file: "noctalia.png"
+  desc: "noctalia radova"
 meta:
-  file: ""
-  desc: ""
+  file: "noctalia.png"
+  desc: "noctalia radova"
 draft: true
 title: "رادوفا لينكس تقدم واجهة سطح المكتب المخصصة Lumora-Shell المبنية على أساس Noctalia"
 terms: "سطح المكتب"
@@ -14,9 +14,12 @@ issue:
 - "lumora-shell"
 - "غلاف سطح المكتب"
 - "إعادة بناء الهوية"
-owner: "Muhammad Haydar"
-modified: 2026-12-24 23:59:00 +0700
-published: 2026-12-24 23:59:00 +0700
+owner: 
+- "muhammad-haydar"
+- "muhammad-ridho-nur-islam"
+- "muhammad-suyuthi-alkautsar"
+modified: 2026-12-24T23:59:00+07:00
+published: 2026-12-24T23:59:00+07:00
 description: "تقدم رادوفا غلاف سطح المكتب المخصص Lumora-Shell المبني على أساس Noctalia مع شريط حالة معاد ترتيبه وميزة شريط الإرساء."
 ---
 
