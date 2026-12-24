@@ -1,25 +1,26 @@
 ---
 date: 2026-12-24T09:00:00+07:00
-sorts: 5
-feat:
-  file: "image-wallpaper-1.png"
-  desc: "How to change wallpaper in Noctalia thumbnail"
-  capt: "Change desktop wallpaper in Noctalia (Radova OS)"
-meta:
-  file: "image-wallpaper-1.png"
-  desc: "How to change wallpaper in Noctalia banner"
-  capt: "Radova OS Tutorial"
-draft: false
 title: "Change the Wallpaper"
-terms: "Desktop"
-issue:
-  - "firewall"
-  - "nftables"
-  - "linux networking"
-owner: "Muhammad Fathi Rakha"
-modified: 2026-01-08T07:00:00
-published: 2026-01-08T07:00:00
-description: "Step-by-step guide to changing and positioning your desktop wallpaper in the Noctalia desktop environment on Radova OS."
+sorts: 5
+heros:
+    lead_bold: Learn by Doing,
+    lead_base: Not Just Watching
+    feat:
+        darks: guides-light.png
+        light: guides-light.png
+    action_1:
+        name: Konten
+        icon: ph-rocket-launch
+        link: https://test.com
+    action_2:
+        name: Pengelola
+        icon: ph-users
+        link: https://test.com 
+    init: init 5
+    peel: Baca dan diskusikan
+    desc: Panduan praktis yang mudah diikuti, mulai dari pengaturan dasar hingga tips   penggunaan harian di Radova Linux.
+owner: gibran-zizzami
+description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
 ---
 
 ## How to Change the Wallpaper in Radova Linux

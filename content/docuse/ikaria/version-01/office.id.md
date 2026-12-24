@@ -18,7 +18,8 @@ heros:
         link: https://test.com 
     init: init 5
     peel: Baca dan diskusikan
-    desc: Panduan praktis yang mudah diikuti, mulai dari pengaturan dasar hingga tips penggunaan harian di Radova Linux.
+    desc: Panduan praktis yang mudah diikuti, mulai dari pengaturan dasar hingga tips   penggunaan harian di Radova Linux.
+owner: gibran-zizzami
 description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
 ---
 
