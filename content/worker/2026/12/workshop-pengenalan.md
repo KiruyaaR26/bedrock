@@ -11,8 +11,8 @@ date: 2026-12-24T15:00:00+07:00
 draft: false
 detail:
   seats: 8
-  start: 2026-12-28T15:00:00+07:00
-  close: 2026-12-28T18:00:00+07:00
+  start: 2026-12-23T15:00:00+07:00
+  close: 2026-12-23T18:00:00+07:00
   label: "Online Workshop"
   level: "Beginner"
   certs: Participant
@@ -40,11 +40,11 @@ mentor:
   role: "Linux System Engineer"
   repo: github.username
 enroll:
-  stat: true
+  stat: false
   link: https://google.form.com/apalahs
   apis: https://api.google.form.com/apalahs
-  start: 2026-12-25T16:00:00+07:00
-  close: 2026-12-27T22:00:00+07:00
+  start: 2026-12-24T16:00:00+07:00
+  close: 2026-12-24T18:00:00+07:00
   price: 0
 Description: "Learn how to download, create bootable media, partition Btrfs disks, and practically install and configure Radova Linux from scratch."
 ---
