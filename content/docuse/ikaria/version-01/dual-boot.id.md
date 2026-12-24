@@ -10,7 +10,7 @@ meta:
   desc: "Welcome to Radova Workshop Banner"
   capt: "caption data"
 draft: false
-title: "Tutorial Instalasi Radova Dual Boot"
+title: "Instalasi Dual Boot"
 terms: "Installation"
 owner: "Gibran Zizzami"
 description: "Modul ini akan menjelaskan panduan cara instalasi penuh Linux Radova dengan dual boot atau ada sistem operasi lain"
