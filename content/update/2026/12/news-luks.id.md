@@ -1,11 +1,11 @@
 ---
-date: 2026-12-11T07:00:00
+date: 2026-12-24T23:59:00+07:00
 feat:
-  file: ""
-  desc: ""
+  file: "luks.png"
+  desc: "luks radova"
 meta:
-  file: ""
-  desc: ""
+  file: "luks.png"
+  desc: "luks radova"
 draft: true
 title: "Radova Linux enkripsi disk LUKS2 secara otomatis saat instalasi"
 terms: "Keamanan"
@@ -14,9 +14,11 @@ issue:
   - "enkripsi disk"
   - "installer"
   - "keamanan data"
-owner: "Dimas Yoga Irtanto"
-modified: 2026-12-11T07:00:00
-published: 2026-12-11T07:00:00
+owner:
+- "dimas-yoga-irtanto"
+- "muhammad-ridho-nur-islam"
+modified: 2026-12-24T23:59:00+07:00
+published: 2026-12-24T23:59:00+07:00
 description: "Radova Linux menambahkan dukungan LUKS2 yang terintegrasi dengan installer, sehingga enkripsi disk berjalan otomatis sejak instalasi."
 ---
  

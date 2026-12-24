@@ -1,11 +1,11 @@
 ---
 date: 2026-12-24T23:59:00+07:00
 feat:
-  file: ""
-  desc: ""
+  file: "luks.png"
+  desc: "luks radova"
 meta:
-  file: ""
-  desc: ""
+  file: "luks.png"
+  desc: "luks radova"
 draft: true
 title: "Radova Linux automatically enables LUKS2 disk encryption during installation"
 terms: "Security"
@@ -14,7 +14,9 @@ issue:
   - "disk encryption"
   - "installer"
   - "data security"
-owner: "Dimas Yoga Irtanto"
+owner:
+- "dimas-yoga-irtanto"
+- "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Radova Linux adds LUKS2 support integrated into the installer, enabling automatic disk encryption right from installation."
