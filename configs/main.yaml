@@ -73,25 +73,25 @@ languages:
     title: Linux Radova 
     menus:
       main:
-  - name: الفعاليات
-    pageRef: /events
-    weight: 1
-  - name: التحديثات
-    pageRef: /latest
-    weight: 3
-  - name: التوثيق
-    pageRef: /guides
-    weight: 4
-drop:
-  - name: حول النظام
-    pageRef: /involve
-    weight: 1
-  - name: التاريخ
-    pageRef: /involve/history
-    weight: 2
-  - name: التواصل
-    pageRef: /contact
-    weight: 3
+      - name: الفعاليات
+        pageRef: /events
+        weight: 1
+      - name: التحديثات
+        pageRef: /latest
+        weight: 3
+      - name: التوثيق
+        pageRef: /guides
+        weight: 4
+      drop:
+        - name: حول النظام
+          pageRef: /involve
+          weight: 1
+        - name: التاريخ
+          pageRef: /involve/history
+          weight: 2
+        - name: التواصل
+          pageRef: /contact
+          weight: 3
     
 params:
   author: Radova Linux Development team
