@@ -15,8 +15,8 @@ issue:
   - "strug"
   - "terminal"
 owner:
-- "muhammad-rafly"
-- "muhammad-ridho-nur-islam"
+  - "muhammad-rafly"
+  - "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Zsh was chosen for its smarter autocompletion, wide variety of themes, stylish look, and freedom to customize."

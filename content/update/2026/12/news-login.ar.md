@@ -10,14 +10,14 @@ draft: true
 title: "رادوفا لينكس تقدم مظهر تسجيل دخول بطابع شخصي أكبر عبر أداة Noctalia Greeter"
 terms: "سطح المكتب"
 issue:
-- "تسجيل الدخول"
-- "noctalia greeter"
-- "مدير تسجيل الدخول"
-- "الواجهة"
+  - "تسجيل الدخول"
+  - "noctalia greeter"
+  - "مدير تسجيل الدخول"
+  - "الواجهة"
 owner: 
-- "dimas-yoga-irtanto"
-- "muhammad-ridho-nur-islam"
-- "muhammad-suyuthi-alkautsar"
+  - "dimas-yoga-irtanto"
+  - "muhammad-ridho-nur-islam"
+  - "muhammad-suyuthi-alkautsar"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "خصصت رادوفا أداة Noctalia Greeter بوصفها مدير تسجيل الدخول، بما في ذلك نقل زر الطاقة إلى منتصف الجزء السفلي من الشاشة."

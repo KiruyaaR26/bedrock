@@ -15,8 +15,8 @@ issue:
   - "scrollable tiling"
   - "desktop environment"
 owner:
-- "muhammad-rafly"
-- "muhammad-ridho-nur-islam"
+  - "muhammad-rafly"
+  - "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Niri was chosen because it is faster than Hyprland, arranges windows sideways, and provides shortcuts for launching applications."

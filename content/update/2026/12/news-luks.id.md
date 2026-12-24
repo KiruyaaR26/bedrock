@@ -15,8 +15,8 @@ issue:
   - "installer"
   - "keamanan data"
 owner:
-- "dimas-yoga-irtanto"
-- "muhammad-ridho-nur-islam"
+  - "dimas-yoga-irtanto"
+  - "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Radova Linux menambahkan dukungan LUKS2 yang terintegrasi dengan installer, sehingga enkripsi disk berjalan otomatis sejak instalasi."

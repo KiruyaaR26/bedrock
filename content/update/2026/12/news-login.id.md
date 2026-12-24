@@ -15,8 +15,8 @@ issue:
   - "login manager"
   - "antarmuka"
 owner:
-- "dimas-yoga-irtanto"
-- "muhammad-ridho-nur-islam"
+  - "dimas-yoga-irtanto"
+  - "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Radova menyesuaikan Noctalia Greeter sebagai login manager, termasuk memindahkan tombol power ke tengah bawah layar."

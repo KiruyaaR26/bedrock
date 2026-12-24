@@ -15,8 +15,8 @@ issue:
   - "design guideline"
   - "antarmuka"
 owner:
-- "sultan-fajar-ramadhan"
-- "muhammad-ridho-nur-islam"
+  - "sultan-fajar-ramadhan"
+  - "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Layar login dan lockscreen Radova Linux dirombak: sudut membulat diseragamkan, elemen kartu dihapus, dan widget waktu serta tanggal baru ditambahkan."
