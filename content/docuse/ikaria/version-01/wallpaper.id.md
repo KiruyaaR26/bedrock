@@ -1,5 +1,5 @@
 ---
-date: 2026-01-08T07:00:00
+date: 2026-12-24T09:00:00+07:00
 sorts: 5
 feat:
   file: "image-wallpaper-1.png"
@@ -8,7 +8,7 @@ meta:
   file: "image-wallpaper-1.png"
   desc: "Banner cara mengganti wallpaper di Noctalia"
 draft: false
-title: "Cara Mengganti Wallpaper di Noctalia (Radova Linux)"
+title: "Mengubah wallpaper"
 terms: "Desktop"
 issue:
   - "firewall"

@@ -1,4 +1,5 @@
 ---
+date: 2026-12-24T09:00:00+07:00
 title: "Office Installation"
 sorts: 4
 heros:

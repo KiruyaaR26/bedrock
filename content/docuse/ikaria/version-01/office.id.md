@@ -1,5 +1,6 @@
 ---
-title: "Office Installation"
+date: 2026-12-24T09:00:00+07:00
+title: "Instalasi office"
 sorts: 4
 heros:
     lead_bold: Learn by Doing,

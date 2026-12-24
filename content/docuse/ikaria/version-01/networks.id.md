@@ -1,6 +1,6 @@
 ---
 date: 2026-12-24T09:00:00+07:00
-title: "Network"
+title: "Jaringan"
 sorts: 3
 heros:
     lead_bold: Learn by Doing,
