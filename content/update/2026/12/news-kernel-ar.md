@@ -1,11 +1,11 @@
 ---
 date: 2026-12-24T23:59:00+07:00
 feat:
-  file: ""
-  desc: ""
+  file: "kernel.png"
+  desc: "kernel radova"
 meta:
-  file: ""
-  desc: ""
+  file: "kernel.png"
+  desc: "kernel radova"
 draft: false
 title: "صدور نواة لينكس رادوفا رسميًا جامعةً بين تحسينات الأداء والأمان وحوسبة الذكاء الاصطناعي"
 terms: "النواة"
