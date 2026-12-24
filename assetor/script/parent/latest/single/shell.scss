@@ -1,0 +1,12 @@
+.st-single {
+    color: var(--text-primary-900);
+    background: var(--surface-900);
+
+    .wrap {
+        padding-inline: var(--section-gaps);
+    }
+
+    .st-article {
+        max-width: 52rem;
+    }
+}
