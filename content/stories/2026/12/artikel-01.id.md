@@ -15,8 +15,8 @@ issue:
   - "command"
   - "pacman"
 terms: "package manager"
-owner: "Rakha Herlambang"
-description: "Cara menginstal aplikasi menggunakan pacman di linux"
+owner: "rakha-herlambang"
+description: "Panduan praktis untuk pemula tentang cara mencari, memasang, memperbarui, hingga menghapus aplikasi menggunakan pacman di Linux (termasuk Radova OS) langsung dari terminal secara cepat dan rapi."
 ---
 
 # Mengenal Pacman: Cara Praktis Mengelola Aplikasi di Radova OS

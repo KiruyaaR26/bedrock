@@ -14,8 +14,8 @@ issue:
   - "comand"
   - "linux"
 terms: "linux"
-owner: "Rakha Herlambang"
-description: "Mengenal perintah perintah dasar di linux"
+owner: "rakha-herlambang"
+description: "Panduan praktis untuk pemula tentang perintah-perintah dasar terminal di Linux (termasuk Radova OS), mulai dari berpindah direktori hingga mengelola file sehari-hari dengan cepat dan efisien."
 ---
 # Mengenal Perintah Dasar Terminal: Panduan Praktis untuk Pengguna Radova OS
 
