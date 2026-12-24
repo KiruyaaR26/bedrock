@@ -24,30 +24,30 @@ description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang 
 ---
 
 ## Libreoffice
-LibreOffice adalah aplikasi perkantoran sumber terbuka (open-source) yang populer untuk membuat dan mengedit berbagai jenis dokumen, mulai dari tulisan (Writer), lembar kerja atau tabel (Calc), hingga slide presentasi (Impress).
+LibreOffice is a popular open-source office suite for creating and editing various types of documents, ranging from text documents (Writer) and spreadsheets (Calc) to presentation slides (Impress).
 
-Untuk versi yang sudah stabil, gunakan perintah:
+For the stable version, use the following command:
 ```
 sudo pacman -S libreoffice-still 
 ```
 
-Untuk versi yang selalu mendapatkan pembaruan fitur paling anyar lebih cepat dibandingkan versi stabil. Cocok bagi Anda yang ingin mencoba fitur-fitur terbaru LibreOffice
+This version receives the latest feature updates sooner than the stable version. It is suitable for those who want to try out the newest features in LibreOffice.
 ```
 sudo pacman -S libreoffice-fresh
 ```
 
 ## WPS Office
-WPS Office untuk Linux merupakan alternatif berpemilik (proprietary) untuk Microsoft Office dengan antarmuka pengguna modern yang mendukung transfer berkas lintas perangkat serta pencadangan ke cloud. Paket perangkat lunak ini mencakup Writer, Presentation, dan Spreadsheets.
+WPS Office for Linux is a proprietary alternative to Microsoft Office, featuring a modern user interface that supports cross-device file transfers and cloud backups. The software suite includes Writer, Presentation, and Spreadsheets.
 
-Untuk instalasi WPS Office, gunakan perintah:
+To install WPS Office, use the following command:
 ```
 yay -S wps-office
 ```
 
 ## OnlyOffice
-OnlyOffice adalah paket aplikasi perkantoran (office suite) gratis dan sumber terbuka (open-source) yang dirancang untuk membuat, mengedit, dan berkolaborasi pada dokumen teks, spreadsheet, presentasi, serta file PDF.
+OnlyOffice is a free, open-source office suite designed for creating, editing, and collaborating on text documents, spreadsheets, presentations, and PDF files.
 
-Untuk instalasi OnlyOffice, gunakan perintah:
+To install OnlyOffice, use the following command:
 ```
 yay -S onlyoffice-bin
 ```
