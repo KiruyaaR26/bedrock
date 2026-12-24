@@ -7,7 +7,7 @@ meta:
   file: "image.webp"
   desc: "Radova Linux Installation Training Banner"
 term: linux
-date: 2026-12-28T15:00:00+07:00
+date: 2026-12-24T15:00:00+07:00
 draft: false
 detail:
   seats: 8
@@ -45,7 +45,7 @@ enroll:
   apis: https://api.google.form.com/apalahs
   start: 2026-12-25T16:00:00+07:00
   close: 2026-12-27T22:00:00+07:00
-  price: free
+  price: 0
 Description: "Learn how to download, create bootable media, partition Btrfs disks, and practically install and configure Radova Linux from scratch."
 ---
 
