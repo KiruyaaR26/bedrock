@@ -1,11 +1,11 @@
 ---
-date: 2027-01-01T07:00:00
+date: 2026-12-24T23:59:00+07:00
 feat:
-  file: ""
-  desc: ""
+  file: "noctalia.png"
+  desc: "noctalia radova"
 meta:
-  file: ""
-  desc: ""
+  file: "noctalia.png"
+  desc: "noctalia radova"
 draft: true
 title: "Radova Linux hadirkan Lumora-Shell, antarmuka desktop kustom berbasis Noctalia"
 terms: "Desktop"
@@ -14,9 +14,11 @@ issue:
   - "lumora-shell"
   - "desktop shell"
   - "rebranding"
-owner: "Muhammad Haydar"
-modified: 2027-01-01T07:00:00
-published: 2027-01-01T07:00:00
+owner:
+- "muhammad-haydar"
+- "muhammad-ridho-nur-islam"
+modified: 2026-12-24T23:59:00+07:00
+published: 2026-12-24T23:59:00+07:00
 description: "Radova memperkenalkan Lumora-Shell, desktop shell kustom berbasis Noctalia dengan status bar yang ditata ulang dan fitur dock."
 ---
  

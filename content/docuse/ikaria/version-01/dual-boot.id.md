@@ -1,24 +1,55 @@
 ---
-date: 2026-12-25T09:00:00+07:00
-sorts: 3
-feat: 
-  file: "cover.jpg"
-  desc: "cover.jpg"
-  capt: "caption data"
-meta:
-  file: "image.webp"
-  desc: "Welcome to Radova Workshop Banner"
-  capt: "caption data"
-draft: false
-title: "Tutorial Instalasi Radova Dual Boot"
-terms: "Installation"
-owner: "Gibran Zizzami"
-description: "Modul ini akan menjelaskan panduan cara instalasi penuh Linux Radova dengan dual boot atau ada sistem operasi lain"
+date: 2026-12-24T09:00:00+07:00
+title: "Dual Boot Instalasi"
+sorts: 2
+heros:
+    lead_bold: Learn by Doing,
+    lead_base: Not Just Watching
+    feat:
+        darks: guides-light.png
+        light: guides-light.png
+    action_1:
+        name: Konten
+        icon: ph-rocket-launch
+        link: https://test.com
+    action_2:
+        name: Pengelola
+        icon: ph-users
+        link: https://test.com 
+    init: init 5
+    peel: Baca dan diskusikan
+    desc: Panduan praktis yang mudah diikuti, mulai dari pengaturan dasar hingga tips   penggunaan harian di Radova Linux.
+owner: gibran-zizzami
+description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
 ---
 
 ## Persiapan
 Untuk download iso Linux Radova anda bisa mengakses ke website [radova](https://radova.org/) lalu klik tombol download.
 ![link download](link-download.jpeg)
+
+Setelah anda mendownload iso, kemudian anda menginput iso Linux Radova ke dalam flashdisk. Download Rufus melalui website [Download Rufus](https://rufus.ie/en/), kemudian klik download
+![rufus 1](rufus-1.png)
+
+Setelah anda klik download, anda klik bagian "rufus-4.16.exe"
+![rufus 2](rufus-2.png)
+
+Setelah itu, anda jalankan aplikasi nya dan tampilannya akan seperti gambar di bawah lalu klik tombol SELECT
+![rufus 3](rufus-3.png)
+
+Lalu anda pilih iso Linux Radova yang telah anda download
+![rufus 4](rufus-4.png)
+
+Kemudian anda pilih GPT pada bagian Partition Schema
+![rufus 5](rufus-5.png)
+
+Hasilnya akan seperti ini dan anda klik tombol start 
+![rufus 6](rufus-6.png)
+
+Pada opsi ini anda pilih opsi yang paling atas artinya anda akan memulai pembuatan iso pada flashdisk anda
+![rufus 7](rufus-7.png)
+
+Kemudian akan ada warning seperti ini untuk memberi tahu bahwa pembuatan iso akan menghapus semua isi pada flashdisk
+![rufus 8](rufus-8.png)
 
 Tahapan selanjutnya adalah membuat free space atau lokasi penyimpanan. Tahapan ini akan membuat ruang penyimpanan yang akan digunakan untuk instalasi Linux Radova. Ketik "Disk Management" di menu start dan pilih opsi "Create and format hard disk partitions".
 ![disk management](ketik-disk-management.jpg)

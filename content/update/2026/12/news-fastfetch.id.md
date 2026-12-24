@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24 23:59:00 +0700
+date: 2026-12-24T23:59:00+07:00
 feat:
-  file: ""
-  desc: ""
+  file: "fastfetch.png"
+  desc: "fastfetch radova"
 meta:
-  file: ""
-  desc: ""
+  file: "fastfetch.png"
+  desc: "fastfetch radova"
 draft: true
 title: "Radova kustomisasi logo Fastfetch dengan ASCII berwarna merah"
 terms: "Terminal"
@@ -14,9 +14,11 @@ issue:
   - "terminal"
   - "branding"
   - "linux"
-owner: "Hisyam Habiburahman"
-modified: 2026-12-24 23:59:00 +0700
-published: 2026-12-24 23:59:00 +0700
+owner:
+- "muhammad-rafly"
+- "muhammad-ridho-nur-islam"
+modified: 2026-12-24T23:59:00+07:00
+published: 2026-12-24T23:59:00+07:00
 description: "Fastfetch di Radova kini menampilkan logo ASCII Radova berwarna merah, menggantikan logo bawaan distribusi Linux."
 ---
  

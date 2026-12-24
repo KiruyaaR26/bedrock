@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24 23:59:00 +0700
+date: 2026-12-24T23:59:00+07:00
 feat:
-  file: ""
-  desc: ""
+  file: "login.png"
+  desc: "login radova"
 meta:
-  file: ""
-  desc: ""
+  file: "login.png"
+  desc: "login radova"
 draft: true
 title: "رادوفا لينكس تقدم مظهر تسجيل دخول بطابع شخصي أكبر عبر أداة Noctalia Greeter"
 terms: "سطح المكتب"
@@ -14,9 +14,12 @@ issue:
 - "noctalia greeter"
 - "مدير تسجيل الدخول"
 - "الواجهة"
-owner: "Dimas Yoga Irtanto"
-modified: 2026-12-24 23:59:00 +0700
-published: 2026-12-24 23:59:00 +0700
+owner: 
+- "dimas-yoga-irtanto"
+- "muhammad-ridho-nur-islam"
+- "muhammad-suyuthi-alkautsar"
+modified: 2026-12-24T23:59:00+07:00
+published: 2026-12-24T23:59:00+07:00
 description: "خصصت رادوفا أداة Noctalia Greeter بوصفها مدير تسجيل الدخول، بما في ذلك نقل زر الطاقة إلى منتصف الجزء السفلي من الشاشة."
 ---
 
