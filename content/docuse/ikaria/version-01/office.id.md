@@ -1,5 +1,6 @@
 ---
-title: "Office Installation"
+date: 2026-12-24T09:00:00+07:00
+title: "Instalasi office"
 sorts: 4
 heros:
     lead_bold: Learn by Doing,
@@ -17,7 +18,8 @@ heros:
         link: https://test.com 
     init: init 5
     peel: Baca dan diskusikan
-    desc: Panduan praktis yang mudah diikuti, mulai dari pengaturan dasar hingga tips penggunaan harian di Radova Linux.
+    desc: Panduan praktis yang mudah diikuti, mulai dari pengaturan dasar hingga tips   penggunaan harian di Radova Linux.
+owner: gibran-zizzami
 description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
 ---
 
