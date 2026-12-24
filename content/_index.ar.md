@@ -1,8 +1,8 @@
 ---
 title: "Radova Release Chapters"
 heros:
-    lead_bold: Just As Simple
-    lead_base: As That
+    lead_bold: بهذا القدر من اليسر،
+    lead_base: لا غير
     feat:
         darks: home-dark.png
         light: home-light.png 
@@ -18,9 +18,9 @@ heros:
     peel: RADOVA LINUX
     desc: تأتي رادوفا لينكس بابتكار واحد يوفر الخفة والاستقرار والمرونة، ويمنحك الراحة والسهولة.
 lead_1:
-    lead_bold: No Single Blueprint
-    lead_base: Fits Every Need
-    head: Step Into The Journey
+    lead_bold: ما من مخطط واحد
+    lead_base: يناسب كل احتياج
+    head: انطلق في الرحلة
     iter: "02"
     foot: SYS // INIT 5
 rail_1:
@@ -55,8 +55,8 @@ rail_1:
         - name: "تنزيل الخادم"
           link: "/download/desktop"
 lead_2:
-    lead_bold: Four Core Pillars Built
-    lead_base: Into One Linux system
+    lead_bold: أربع ركائز أساسية مدمجة
+    lead_base: في نظام لينكس واحد
     head: DONT REPEAT YOURSELF
     iter: "02"
     foot: ZERO-TRUST // SYSTEM ARCHITECTURE
@@ -82,8 +82,8 @@ rice_1:
     label: "إعداد @null"
     url: "https://github.com/almuhdilkarim/"
 feat_2:
-    lead_bold: Keep It,
-    lead_base: Simple Stupid.
+    lead_bold: ما قلّ,
+    lead_base: ودلّ.
     head: APPLICATION 
     foot: FROM MULTIPLE SOURCE
     iter: "03"
