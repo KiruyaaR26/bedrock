@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24T23:59:00+07:00
+date: 2026-12-24T00:59:00+07:00
 feat:
   file: "zsh.png"
   desc: "Thumbnail terminal Zsh dengan Oh My Zsh"
