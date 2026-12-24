@@ -3,6 +3,10 @@
 @use "timestory.scss";
 @use "setstories.scss";
 @use "getutorial.scss";
+@use "single/shell.scss";
+@use "single/banner.scss";
+@use "single/header.scss";
+@use "single/prose.scss";
 
 .siderow, .swap {
     padding-inline: var(--section-gaps);
