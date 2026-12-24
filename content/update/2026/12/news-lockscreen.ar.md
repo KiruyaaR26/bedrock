@@ -1,11 +1,11 @@
 ---
-date: 2026-12-11T07:00:00
+date: 2026-12-24T23:59:00+07:00
 feat:
-  file: ""
-  desc: ""
+  file: "lockscreen.png"
+  desc: "lockscreen radova"
 meta:
-  file: ""
-  desc: ""
+  file: "lockscreen.png"
+  desc: "lockscreen radova"
 draft: true
 title: "رادوفا لينكس تجري تجديدًا شاملًا لمظهر شاشة تسجيل الدخول وشاشة القفل وفق إرشادات التصميم"
 terms: "سطح المكتب"
@@ -14,9 +14,12 @@ issue:
 - "تسجيل الدخول"
 - "إرشادات التصميم"
 - "الواجهة"
-owner: "Sultan Fajar Ramadhan"
-modified: 2026-12-11T07:00:00
-published: 2026-12-11T07:00:00
+owner: 
+- "sultan-fajar-ramadhan"
+- "muhammad-ridho-nur-islam"
+- "muhammad-suyuthi-alkautsar"
+modified: 2026-12-24T23:59:00+07:00
+published: 2026-12-24T23:59:00+07:00
 description: "شهدت شاشة تسجيل الدخول وشاشة القفل في رادوفا لينكس تجديدًا شاملًا: توحيد الزوايا المستديرة، وإزالة عناصر البطاقات، وإضافة أداة مصغرة جديدة للوقت والتاريخ."
 ---
 

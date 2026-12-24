@@ -1,11 +1,11 @@
 ---
-date: 2026-12-10T07:00:00
+date: 2026-12-24T23:59:00+07:00
 feat:
-  file: ""
-  desc: ""
+  file: "kernel.png"
+  desc: "kernel radova"
 meta:
-  file: ""
-  desc: ""
+  file: "kernel.png"
+  desc: "kernel radova"
 draft: true
 title: "Kernel Linux Radova resmi dirilis, gabungkan optimasi performa, keamanan, dan komputasi AI"
 terms: "Kernel"
@@ -14,9 +14,9 @@ issue:
   - "linux-tkg"
   - "keamanan"
   - "komputasi ai"
-owner: "Muhammad Ridho Nur Islam"
-modified: 2026-12-24 23:59:00 +0700
-published: 2026-12-24 23:59:00 +0700
+owner: "muhammad-ridho-nur-islam"
+modified: 2026-12-24T23:59:00+07:00
+published: 2026-12-24T23:59:00+07:00
 description: "Linux Radova berbasis Linux-tkg dengan upstream Linux 7.3.2, dirilis bersama distribusi Radova melalui repositori SourceForge."
 ---
  

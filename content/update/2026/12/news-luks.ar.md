@@ -1,11 +1,11 @@
 ---
-date: 2026-12-24 23:59:00 +0700
+date: 2026-12-24T23:59:00+07:00
 feat:
-  file: ""
-  desc: ""
+  file: "luks.png"
+  desc: "luks radova"
 meta:
-  file: ""
-  desc: ""
+  file: "luks.png"
+  desc: "luks radova"
 draft: true
 title: "رادوفا لينكس تشفر القرص بتقنية LUKS2 تلقائيًا أثناء التثبيت"
 terms: "الأمان"
@@ -14,9 +14,12 @@ issue:
 - "تشفير القرص"
 - "برنامج التثبيت"
 - "أمان البيانات"
-owner: "Dimas Yoga Irtanto"
-modified: 2026-12-24 23:59:00 +0700
-published: 2026-12-24 23:59:00 +0700
+owner:
+- "dimas-yoga-irtanto"
+- "muhammad-ridho-nur-islam"
+- "muhammad-suyuthi-alkautsar"
+modified: 2026-12-24T23:59:00+07:00
+published: 2026-12-24T23:59:00+07:00
 description: "تضيف رادوفا لينكس دعم تقنية LUKS2 المدمجة في برنامج التثبيت، بحيث يعمل تشفير القرص تلقائيًا منذ التثبيت."
 ---
 

@@ -1,11 +1,11 @@
 ---
-date: 2026-12-11T07:00:00
+date: 2026-12-24T23:59:00+07:00
 feat:
-  file: ""
-  desc: ""
+  file: "snapshot.png"
+  desc: "snapshot radova"
 meta:
-  file: ""
-  desc: ""
+  file: "snapshot.png"
+  desc: "snapshot radova"
 draft: true
 title: "Radova Linux hadirkan pemulihan sistem lewat Btrfs Assistant dan Snapper"
 terms: "Sistem"
@@ -14,9 +14,11 @@ issue:
   - "btrfs"
   - "snapper"
   - "pemulihan sistem"
-owner: "Sultan Fajar Ramadhan"
-modified: 2026-12-11T07:00:00
-published: 2026-12-11T07:00:00
+owner:
+- "sultan-fajar-ramadhan"
+- "muhammad-ridho-nur-islam"
+modified: 2026-12-24T23:59:00+07:00
+published: 2026-12-24T23:59:00+07:00
 description: "Radova Linux menyertakan fitur snapshot bawaan dengan Btrfs Assistant sebagai antarmuka grafis dan Snapper sebagai backend."
 ---
  
