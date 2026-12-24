@@ -123,4 +123,3 @@ lalu setelah itu, anda bisa menunggu proses instalasi sampai selesai. Jika prose
 
 Ternyata semudah itu. Ayo lakukan sendiri dan mulai gunakan Linux Radova sebagai sistem operasi anda
 
----
