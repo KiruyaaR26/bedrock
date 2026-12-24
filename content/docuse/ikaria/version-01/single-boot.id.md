@@ -27,23 +27,29 @@ description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang 
 Untuk download iso Linux Radova anda bisa mengakses ke website [radova](https://radova.org/) lalu klik tombol download.
 ![link download](link-download.jpeg)
 
-Tahapan selanjutnya adalah membuat free space atau lokasi penyimpanan. Tahapan ini akan membuat ruang penyimpanan yang akan digunakan untuk instalasi Linux Radova. Ketik "Disk Management" di menu start dan pilih opsi "Create and format hard disk partitions".
-![disk management](ketik-disk-management.jpg)
+Setelah anda mendownload iso, kemudian anda menginput iso Linux Radova ke dalam flashdisk. Download Rufus melalui website [Download Rufus](https://rufus.ie/en/), kemudian klik download
+![rufus 1](rufus-1.png)
 
-tampilan saat sudah masuk ke disk management seperti gambar di bawah.
-![tampilan awal](tampilan-awal-disk-management.jpg)
+Setelah anda klik download, anda klik bagian "rufus-4.16.exe"
+![rufus 2](rufus-2.png)
 
-Jika windows anda menggunakan bitlocker, dimatikan terlebih dahulu. Setelah itu, klik kanan pada partisi atau lokasi penyimpanan yang anda pilih lalu klik opsi "shrink volume".
-![shrink volume](shrink-volume.jpg)
+Setelah itu, anda jalankan aplikasi nya dan tampilannya akan seperti gambar di bawah lalu klik tombol SELECT
+![rufus 3](rufus-3.png)
 
-akan muncul tampilan seperti ini
-![tampilan shrink volume](tampilan-shrink-volume.jpg)
+Lalu anda pilih iso Linux Radova yang telah anda download
+![rufus 4](rufus-4.png)
 
-Lalu anda isi jumlah partisi atau penyimpanan yang anda inginkan pada bagian "enter the amount of space to shrink in MB", total minimum partisi atau penyimpanan Linux Radova ini adalah 20GB. Total partisi atau penyimpanan ini yang nanti akan anda gunakan untuk Linux Radova anda.
-![contoh total partisi](contoh-total-partisi.jpg)
+Kemudian anda pilih GPT pada bagian Partition Schema
+![rufus 5](rufus-5.png)
 
-Hasil dari shrink volume anda akan muncul seperti ini. Bagian unallocated itu adalah hasil dari shrink yang anda buat
-![selesai shrink volume](tampilan-selesai-shrink-volume.jpg)
+Hasilnya akan seperti ini dan anda klik tombol start 
+![rufus 6](rufus-6.png)
+
+Pada opsi ini anda pilih opsi yang paling atas artinya anda akan memulai pembuatan iso pada flashdisk anda
+![rufus 7](rufus-7.png)
+
+Kemudian akan ada warning seperti ini untuk memberi tahu bahwa pembuatan iso akan menghapus semua isi pada flashdisk
+![rufus 8](rufus-8.png)
 
 ## Langkah pertama
 Masuk ke instalasi radova dengan memilih menu Radova install menu (X86_64, UEFI) seperti gambar di bawah

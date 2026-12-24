@@ -24,8 +24,32 @@ description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang 
 ---
 
 ## Preparation
-To download the Radova Linux ISO, visit the [radova](https://radova.org/) website and click the download button.
+To download the Radova Linux ISO, you can visit the [Radova](https://radova.org/) website and click the download button.
 ![download link](link-download.jpeg)
+
+After downloading the ISO file, you will need to write the Linux Radova ISO to a flash drive. Download Rufus from the official website [Download Rufus](https://rufus.ie/en/) by clicking the download link.
+![rufus 1](rufus-1.png)
+
+Once you have clicked download, select the "rufus-4.16.exe" file.
+![rufus 2](rufus-2.png)
+
+Next, launch the application. The interface should appear as shown below; click the "SELECT" button.
+![rufus 3](rufus-3.png)
+
+Choose the Linux Radova ISO file that you previously downloaded.
+![rufus 4](rufus-4.png)
+
+Then, select "GPT" under the "Partition scheme" option.
+![rufus 5](rufus-5.png)
+
+The setup should look like this; click the "START" button.
+![rufus 6](rufus-6.png)
+
+Select the top option to begin the process of writing the ISO to your flash drive.
+![rufus 7](rufus-7.png)
+
+A warning will appear, indicating that this process will erase all existing data on the flash drive.
+![rufus 8](rufus-8.png)
 
 The next step is to create free space or a storage location. This step creates storage space that will be used for installing Radova Linux. Type "Disk Management" in the Start menu and select "Create and format hard disk partitions".
 ![disk management](ketik-disk-management.jpg)
