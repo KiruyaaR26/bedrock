@@ -1,5 +1,5 @@
 ---
-title: "Let Free"
+title: "Being Free"
 heros:
     lead_bold: بهذا القدر من اليسر،
     lead_base: لا غير
