@@ -5,8 +5,8 @@ heros:
     lead_bold: Less Yapping,
     lead_base: Unlock New Skills
     feat:
-        darks: event-dark.png
-        light: event-light.png 
+        darks: event-light.webp
+        light: event-light.webp 
     action_1:
         name: Jelajahi Acara
         icon: ph-rocket-launch

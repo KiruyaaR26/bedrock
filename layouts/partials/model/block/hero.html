@@ -1,25 +1,24 @@
-<section id="hero" class="hero relative xs:py-6 sm:py-8 md:py-12" aria-labelledby="hero-title">
-    <div class="grid items-center xs:grid-cols-1 xs:gap-6 md:grid-cols-2 md:gap-8 lg:gap-12">
-		<div class="left">
+<section id="hero" class="hero relative flex items-center" aria-labelledby="hero-title">
+    <div class="grid grid-cols-12 items-center xs:gap-6 md:gap-8 lg:gap-12">
+		<div class="left col-span-8">
 			{{- with .Params.heros.feat -}}
-				{{- $page := $ -}}
-				<div class="hero-media">
-					{{- with .light -}}
-						{{- $light := $page.Resources.Get . | default (and $page.Parent ($page.Parent.Resources.Get .)) | default (resources.Get .) -}}
-						{{- with $light -}}
-							<img src="{{ .RelPermalink }}" alt="{{ $page.Title | default "Hero cover" }}" class="img-light w-full xs:block" loading="eager" decoding="async">
-						{{- end -}}
+			<div class="hero-media">
+				{{- with .light -}}
+					{{- $light := $.Resources.Get . | default (and $.Parent ($.Parent.Resources.Get .)) | default (resources.Get .) -}}
+					{{- with $light -}}
+						<img src="{{ .RelPermalink }}" alt="{{ $.Title | default "Hero cover" }}" class="img-light w-full xs:block" loading="eager" decoding="async">
 					{{- end -}}
-					{{- with .darks -}}
-						{{- $dark := $page.Resources.Get . | default (and $page.Parent ($page.Parent.Resources.Get .)) | default (resources.Get .) -}}
-						{{- with $dark -}}
-							<img src="{{ .RelPermalink }}" alt="{{ $page.Title | default "Hero cover" }}" class="img-darks w-full xs:hidden" loading="eager" decoding="async">
-						{{- end -}}
+				{{- end -}}
+				{{- with .darks -}}
+					{{- $dark := $.Resources.Get . | default (and $.Parent ($.Parent.Resources.Get .)) | default (resources.Get .) -}}
+					{{- with $dark -}}
+						<img src="{{ .RelPermalink }}" alt="{{ $.Title | default "Hero cover" }}" class="img-darks w-full xs:hidden" loading="eager" decoding="async">
 					{{- end -}}
-				</div>
+				{{- end -}}
+			</div>
 			{{- end -}}
 		</div>
-		<div class="right xs:pl-0 md:pl-8 lg:pl-8">
+		<div class="right col-span-4">
 			 <div class="strip flex flex-wrap items-center justify-between xs:gap-2 xs:pb-3 md:pb-4">
 				{{- with .Params.heros.peel -}}
 					<p class="chip inline-flex items-center round-all fw-700 m-0 xs:gap-1 xs:py-1 xs:px-3 xs:text-xss sm:text-xs">{{- . -}}</p>

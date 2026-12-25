@@ -2,7 +2,8 @@
 /* ---- components/hero.css ---- */
 
 .hero {
-    
+
+    min-height: ( calc( 100vh - 58px ) );
     padding-inline:var(--section-gaps);
 
     .chip {
