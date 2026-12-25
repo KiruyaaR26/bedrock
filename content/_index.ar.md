@@ -1,5 +1,5 @@
 ---
-title: "Radova Release Chapters"
+title: "Let Free"
 heros:
     lead_bold: بهذا القدر من اليسر،
     lead_base: لا غير

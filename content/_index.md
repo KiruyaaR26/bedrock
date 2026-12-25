@@ -1,5 +1,5 @@
 ---
-title: "Radova Release Chapters"
+title: "Let Free"
 heros:
     lead_bold: Just As Simple
     lead_base: As That
