@@ -6,4 +6,6 @@
 {{- end -}}
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}" />
 <meta name="robots" content="index, follow" />
+<meta property="og:title" content="{{ .Title }}| Radova Linux {{ site.Params.description }}" />
+<meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}" />
 <link rel="canonical" href="{{ .Permalink }}" />
