@@ -1,5 +1,5 @@
 ---
-title: "Let Free"
+title: "Being Free"
 heros:
     lead_bold: Just As Simple
     lead_base: As That
