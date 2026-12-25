@@ -1,5 +1,5 @@
 {{- define "inline_head" -}}
-    {{- with resources.Get "script/model/events/head.scss" -}}
+    {{- with resources.Get "script/modul/worker/page/head.scss" -}}
         {{- $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt -}}
         <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
@@ -8,12 +8,22 @@
 
 
 {{- define "inline_main" -}}
-    {{- partial "parent/events/single/shell.html" . -}}
+    <main class="ev-single xs:py-6 md:py-12">
+        <div class="wrap">
+            {{- partial "modul/worker/page/hero.html" . -}}
+            {{- partial "modul/worker/page/head.html" . -}}
+            <div class="grid items-start xs:grid-cols-1 xs:gap-8 xs:pt-8 lg:grid-cols-12 lg:gap-12">
+                {{- partial "modul/worker/page/main.html" . -}}
+                {{- partial "modul/worker/page/form.html" . -}}
+            </div>
+        </div>
+    </main>
+
 {{- end -}}
 
 
 {{- define "inline_foot" -}}
-    {{- with resources.Get "script/model/events/defe.scss" -}}
+    {{- with resources.Get "script/modul/worker/page/defe.scss" -}}
         {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/events.css" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">

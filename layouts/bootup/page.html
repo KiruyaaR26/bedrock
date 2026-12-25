@@ -9,7 +9,18 @@
 {{- end -}}
 
 {{- define "inline_main" -}}
-    {{- partial "parent/events/single/shell.html" . -}}
+
+    <main class="ev-single xs:py-6 md:py-12">
+        <div class="wrap">
+            {{- partial "modul/bootup/page/hero.html" . -}}
+            {{- partial "modul/bootup/page/head.html" . -}}
+            <div class="grid items-start xs:grid-cols-1 xs:gap-8 xs:pt-8 lg:grid-cols-12 lg:gap-12">
+                {{- partial "modul/bootup/page/main.html" . -}}
+                {{- partial "modul/bootup/page/form.html" . -}}
+            </div>
+        </div>
+    </main>
+
 {{- end -}}
 
 {{- define "inline_foot" -}}

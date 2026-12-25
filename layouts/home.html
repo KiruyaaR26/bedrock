@@ -1,6 +1,6 @@
 {{- define "inline_head" -}}
 
-    {{- with resources.Get "script/model/upfront/head.scss" -}}
+    {{- with resources.Get "script/parent/homes/head.scss" -}}
         {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
         {{ $css := . | css.Sass $opt }}
         <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
@@ -9,27 +9,27 @@
 {{- end -}}
 
 {{- define "inline_main" -}}
-    
-    {{- partial "model/block/hero.html" . -}}
-    {{- partial "parent/homes/chapter.html" . -}}
-    {{- partial "parent/homes/raileds.html" . -}}
-    {{- partial "parent/homes/leaders.html" . -}}
-    {{- partial "parent/homes/diciple.html" . -}}
-    {{- partial "parent/homes/preview.html" . -}}
-    {{- partial "parent/homes/feature.html" . -}}
-
+    <main class="home">
+        {{- partial "model/block/hero.html"  . -}}
+        {{- partial "parent/homes/lead.html" . -}}
+        {{- partial "parent/homes/slep.html" . -}}
+        {{- partial "parent/homes/laed.html" . -}}
+        {{- partial "parent/homes/fare.html" . -}}
+        {{- partial "parent/homes/prev.html" . -}}
+        {{- partial "parent/homes/apps.html" . -}}
+    </main>
 {{- end -}}
 
 
 {{- define "inline_foot" -}}
 
-    {{- with resources.Get "script/model/upfront/defe.scss" -}}
-        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
+    {{- with resources.Get "script/parent/homes/defe.scss" -}}
+        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/foot.css" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
     {{ end }}
 
-    {{- with resources.Get "script/model/upfront/defe.js" -}}
+    {{- with resources.Get "script/parent/homes/defe.js" -}}
         {{- $jsx := . -}}
         {{- if hugo.IsProduction -}}
         {{- $jsx = . | minify | fingerprint -}}
