@@ -1,0 +1,5 @@
+{{- with resources.Get "script/auxile/head.scss" -}}
+	{{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
+	{{ $css := . | css.Sass $opt }}
+	<style id="core-css-critical">{{ $css.Content | safeCSS }}</style>
+{{- end -}}

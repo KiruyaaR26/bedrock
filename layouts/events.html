@@ -1,8 +1,6 @@
-{{- define "title" -}}{{ .Title }}{{ end -}}
+{{- define "inline_head" -}}
 
-{{- define "inline" -}}
-
-    {{- with resources.Get "script/model/events/head.scss" -}}
+    {{- with resources.Get "script/parent/events/head.scss" -}}
         {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
         {{ $css := . | css.Sass $opt }}
         <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
@@ -10,13 +8,12 @@
 
 {{- end -}}
 
-{{- define "data" }} data-page="index" {{ end -}}
 
-{{- define "main" -}}
+{{- define "inline_main" -}}
 
     <main class="events">
 
-        {{- partial "modul/section/heroest.html" . -}}
+        {{- partial "model/block/hero.html" . -}}
 
         <div class="siderow grid items-start xs:grid-cols-1 xs:gap-6 xs:mb-8 md:gap-8 lg:grid-cols-12 lg:gap-12 lg:mb-12">
             <div class="left xs:col-span-1 xs:static lg:col-span-4 lg:sticky xl:col-span-3">
@@ -31,9 +28,9 @@
 {{- end -}}
 
 
-{{- define "defers" -}}
+{{- define "inline_foot" -}}
 
-    {{- with resources.Get "script/model/events/defe.scss" -}}
+    {{- with resources.Get "script/parent/events/defe.scss" -}}
         {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/events.css" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">

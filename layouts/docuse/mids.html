@@ -1,6 +1,4 @@
-{{- define "title" -}}{{ .Title }}{{ end -}}
-
-{{- define "inline" -}}
+{{- define "inline_head" -}}
 
     {{- with resources.Get "script/model/docuse/head.scss" -}}
         {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
@@ -12,11 +10,25 @@
 
 {{- define "data" }} data-page="index" {{ end -}}
 
-{{- define "main" -}}
-    {{- partial "model/docuse/content.html" . -}}
+{{- define "inline_main" -}}
+
+    <div class="main docuse">
+        <section class="library xs:py-8 md:py-12">
+            <div class="wrap grid items-start xs:grid-cols-1 xs:gap-8 lg:grid-cols-12 lg:gap-12">
+                <aside class="side-col xs:col-span-1 lg:col-span-3 lg:sticky">
+                    {{- partial "modul/docuse/menu.html" . -}}
+                </aside>
+                <div class="docs-col xs:col-span-1 lg:col-span-9">
+                    {{- partial "modul/docuse/pane.html" . -}}
+                    {{- partial "modul/docuse/hero.html" . -}}
+                </div>
+            </div>
+        </section>
+    </div>
+
 {{- end -}}
 
-{{- define "defers" -}}
+{{- define "inline_foot" -}}
 
     {{- with resources.Get "script/model/docuse/defe.scss" -}}
         {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/docuse.css" "outputStyle" "compressed" -}}

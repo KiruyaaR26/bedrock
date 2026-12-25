@@ -1,6 +1,4 @@
-{{- define "title" -}}{{ .Title }}{{ end -}}
-
-{{- define "inline" -}}
+{{- define "inline_head" -}}
 
     {{- with resources.Get "script/model/upfront/head.scss" -}}
         {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
@@ -10,16 +8,15 @@
 
 {{- end -}}
 
-{{- define "data" }} data-page="index" {{ end -}}
 
-{{- define "main" -}}
+{{- define "inline_main" -}}
 
-    {{- partial "modul/section/heroest.html" . -}}
+    {{- partial "model/block/hero.html" . -}}
     
 {{- end -}}
 
 
-{{- define "defers" -}}
+{{- define "inline_foot" -}}
 
     {{- with resources.Get "script/model/upfront/defe.scss" -}}
         {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
@@ -34,6 +31,5 @@
         {{- end -}}
         <script id="jsx-core" src="{{ $jsx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $jsx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
     {{- end -}}
-
 
 {{- end -}}

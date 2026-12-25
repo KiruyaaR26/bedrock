@@ -1,6 +1,6 @@
 {{- define "title" -}}{{ .Title }}{{ end -}}
 
-{{- define "inline" -}}
+{{- define "inline_head" -}}
 
     {{- with resources.Get "script/model/docuse/head.scss" -}}
         {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
@@ -11,9 +11,9 @@
 {{- end -}}
 
 
-{{- define "main" -}}
+{{- define "inline_main" -}}
     <div class="main docuse">
-        {{- partial "modul/section/heroest.html" . -}}
+        {{- partial "model/block/hero.html" . -}}
         {{- partial "parent/guides/docuse.html" . -}}
 
         {{/*        
@@ -30,7 +30,7 @@
     </div>
 {{- end -}}
 
-{{- define "defers" -}}
+{{- define "inline_foot" -}}
 
     {{- with resources.Get "script/parent/guides/defe.scss" -}}
         {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/docuse.css" "outputStyle" "compressed" -}}

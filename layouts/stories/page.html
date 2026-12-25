@@ -1,6 +1,4 @@
-{{- define "title" -}}{{ .Title }}{{ end -}}
-
-{{- define "inline" -}}
+{{- define "inline_head" -}}
     {{- with resources.Get "script/parent/latest/head.scss" -}}
         {{- $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt -}}
@@ -8,13 +6,21 @@
     {{- end -}}
 {{- end -}}
 
-{{- define "data" }} data-page="single" {{ end -}}
+{{- define "inline_main" -}}
 
-{{- define "main" -}}
-    {{- partial "parent/latest/shell.html" . -}}
+    <main class="st-single xs:py-6 md:py-12">
+        <div class="wrap">
+            <article class="st-article mx-auto">
+                {{- partial "modul/stories/hero.html" . -}}
+                {{- partial "modul/stories/head.html" . -}}
+                {{- partial "modul/stories/main.html" . -}}
+            </article>
+        </div>
+    </main>
+
 {{- end -}}
 
-{{- define "defers" -}}
+{{- define "inline_foot" -}}
     {{- with resources.Get "script/parent/latest/defe.scss" -}}
         {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/latest.css" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt | resources.Fingerprint -}}

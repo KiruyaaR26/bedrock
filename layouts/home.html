@@ -1,6 +1,4 @@
-{{- define "title" -}}{{ .Title }}{{ end -}}
-
-{{- define "inline" -}}
+{{- define "inline_head" -}}
 
     {{- with resources.Get "script/model/upfront/head.scss" -}}
         {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
@@ -10,22 +8,20 @@
 
 {{- end -}}
 
-{{- define "data" }} data-page="index" {{ end -}}
-
-{{- define "main" -}}
+{{- define "inline_main" -}}
     
-    {{- partial "modul/section/heroest.html" . -}}
-    {{- partial "parent/upfront/chapter.html" . -}}
-    {{- partial "parent/upfront/raileds.html" . -}}
-    {{- partial "parent/upfront/leaders.html" . -}}
-    {{- partial "parent/upfront/diciple.html" . -}}
-    {{- partial "parent/upfront/preview.html" . -}}
-    {{- partial "parent/upfront/feature.html" . -}}
+    {{- partial "model/block/hero.html" . -}}
+    {{- partial "parent/homes/chapter.html" . -}}
+    {{- partial "parent/homes/raileds.html" . -}}
+    {{- partial "parent/homes/leaders.html" . -}}
+    {{- partial "parent/homes/diciple.html" . -}}
+    {{- partial "parent/homes/preview.html" . -}}
+    {{- partial "parent/homes/feature.html" . -}}
 
 {{- end -}}
 
 
-{{- define "defers" -}}
+{{- define "inline_foot" -}}
 
     {{- with resources.Get "script/model/upfront/defe.scss" -}}
         {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
@@ -40,6 +36,5 @@
         {{- end -}}
         <script id="jsx-core" src="{{ $jsx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $jsx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
     {{- end -}}
-
 
 {{- end -}}

@@ -1,0 +1,7 @@
+{{- with resources.Get "script/auxile/defe.js" -}}
+    {{- $jsx := . -}}
+    {{- if hugo.IsProduction -}}
+      	{{- $jsx = . | minify | fingerprint -}}
+    {{- end -}}
+    <script id="jsx-core" src="{{ $jsx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $jsx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
+{{- end -}}

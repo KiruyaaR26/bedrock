@@ -1,0 +1,57 @@
+{{- define "inline_head" -}}
+
+    {{- with resources.Get "script/parent/feeder/defe.scss" -}}
+        {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
+        {{ $css := . | css.Sass $opt }}
+        <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
+    {{- end -}}
+
+{{- end -}}
+
+{{- define "inline_main" -}}
+
+    <main class="latest">
+        {{- partial "model/block/hero.html" . -}}
+        <div class="siderow grid items-start xs:grid-cols-1 xs:gap-6 xs:mb-8 sm:gap-8 md:grid-cols-12 md:gap-8 lg:mb-12 xl:gap-12">
+            <div class="center xs:col-span-1 md:col-span-12 lg:col-span-6">
+                {{- partial "parent/feeder/timenews.html" . -}}
+            </div>
+            <div class="left xs:col-span-1 md:col-span-6 lg:col-span-3">
+                {{- partial "parent/feeder/newsleft.html" . -}}
+            </div>
+            <div class="right xs:col-span-1 md:col-span-6 lg:col-span-3">
+                {{- partial "parent/feeder/timevuln.html" . -}}
+            </div>
+        </div>
+        <div class="full-grid">
+            <div class="swap grid grid-cols-12">
+                <div class="boxs left xs:col-span-12 md:col-span-12 lg:col-span-3">
+                    {{- partial "parent/feeder/tagstories.html" . -}}
+                </div>
+                <div class="boxs right xs:col-span-12 md:col-span-12 lg:col-span-9">
+                    {{- partial "parent/feeder/letstories.html" . -}}
+                </div>
+            </div>
+        </div>
+    </main>
+    
+{{- end -}}
+
+{{- define "inline_foot" -}}
+
+    {{- with resources.Get "script/parent/feeder/defe.scss" -}}
+        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
+        {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
+        <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+    {{ end }}
+
+    {{- with resources.Get "script/parent/feeder/defe.js" -}}
+        {{- $jsx := . -}}
+        {{- if hugo.IsProduction -}}
+        {{- $jsx = . | minify | fingerprint -}}
+        {{- end -}}
+        <script id="jsx-core" src="{{ $jsx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $jsx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
+    {{- end -}}
+
+
+{{- end -}}

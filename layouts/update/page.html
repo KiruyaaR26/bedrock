@@ -1,6 +1,4 @@
-{{- define "title" -}}{{ .Title }}{{ end -}}
-
-{{- define "inline" -}}
+{{- define "inline_head" -}}
     {{- with resources.Get "script/model/update/head.scss" -}}
         {{- $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt -}}
@@ -10,11 +8,21 @@
 
 {{- define "data" }} data-page="single" {{ end -}}
 
-{{- define "main" -}}
-    {{- partial "parent/update/shell.html" . -}}
+{{- define "inline_main" -}}
+
+    <main class="st-single xs:py-6 md:py-12">
+        <div class="wrap">
+            <article class="st-article mx-auto">
+                {{- partial "modul/update/hero.html" . -}}
+                {{- partial "modul/update/head.html" . -}}
+                {{- partial "modul/update/main.html" . -}}
+            </article>
+        </div>
+    </main>
+
 {{- end -}}
 
-{{- define "defers" -}}
+{{- define "inline_foot" -}}
     {{- range (slice "shell" "banner" "header" "prose") -}}
         {{- $name := . -}}
         {{- with resources.Get (printf "script/parent/update/%s.scss" $name) -}}

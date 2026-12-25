@@ -1,15 +1,13 @@
 <!DOCTYPE html>
 <html lang="{{ .Site.Language.Lang | default "en" }}" dir="{{ .Site.Language.Params.direction | default "ltr" }}" data-theme="light">
 <head>
-  {{- partial "metalite.html" . -}}
-  {{- partial "critical.html" . -}}
-  {{- block "inline" . -}}{{- end -}}
+	{{- partial "model/meta/view.html" . -}}
+	{{- block "inline_head" . -}}{{- end -}}
 </head>
-<body {{ block "data" . }}{{- end -}}>
-  {{- partial "header.html" . -}}
-  {{- block "main" . -}}{{- end -}}
-  {{- partial "footers.html" . -}}
-  {{- partial "deferer.html" . -}}
-  {{ block "defers" . }}{{ end }}
+<body>
+	{{- partial "model/head/view.html" . -}}
+	{{- block "inline_main" . -}}{{- end -}}
+	{{- partial "model/down/view.html" . -}}
+	{{- block "inline_foot" . -}}{{- end -}}
 </body>
 </html>
