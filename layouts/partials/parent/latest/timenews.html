@@ -24,7 +24,7 @@
                                                                                                                                                                    
                 <p class="meta flex flex-wrap items-center ff-mono xs:gap-2 xs:text-xss xs:mb-3 sm:text-xs sm:mb-4">                                                                   
                     {{- with .Params.owner -}}
-    			<span>By <strong>{{ . }}</strong></span>
+    			    <span>By <strong>{{ . }}</strong></span>
                         <span aria-hidden="true">·</span>                                                                                                          
                     {{- end -}}
                     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>

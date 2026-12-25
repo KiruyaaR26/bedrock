@@ -1,10 +1,10 @@
 <section class="main-story">
 
-    <div class="head justify-between px-12 pt-8 pb-4 grid grid-cols-12">
-        <div class="col-span-8">
+    <div class="head justify-between px-12 pt-8 pb-4 lg:grid grid-cols-12">
+        <div class="md:col-span-8">
             <p class="text-xl ">Getting Pay close attention to how they pull it off under the hood, stop sleeping on the docs, and flex your own skills by putting it into practice on Radova Linux</p>
         </div>
-        <div class="pb-2 col-span-4 ml-8">
+        <div class="pb-2 md:col-span-4 lg:ml-8">
             <h2 class="text-3xl pb-3">LET HEAR, THEIR STORIES</h2>
             <a class="action text-xl cta inline-flex items-center fw-600 xs:gap-1" href="/download/desktop">
                 Explore Stories <i class="ph ph-arrow-right ml-2" aria-hidden="true"></i>
@@ -13,15 +13,15 @@
     </div>
     <ul class="main">
         {{- range first 20 (where site.RegularPages "Section" "stories").ByDate -}}
-        <li class="px-12 py-6"><a href="{{ .RelPermalink }}">
-            <article class="grid grid-cols-12 gap-12">
-                <div class="head col-span-5 grid items-between">
+        <li class="lg:px-12 py-6"><a href="{{ .RelPermalink }}">
+            <article class="grid grid-cols-12 xs:gap-0 lg:gap-12">
+                <div class="head grid items-between xs:col-span-12 lg:col-span-5">
                     <h3 class="lead text-xl fw-600 capitalize">{{ .Title }}</h3>
                     <p class="text-sm">
                         {{- .ReadingTime -}} <span class="spare"> Minute{{ if ne .ReadingTime 1 }}s{{ end }} Read</span>
                     </p>
                 </div>
-                <div class="desc col-span-7">
+                <div class="desc xs:col-span-12 lg:col-span-7">
                     <p class="mb-6">{{ .Description }}</p>
                     <div class="meta flex justify-between">
                         <div class="owner text-sm capitalize flex items-center">
