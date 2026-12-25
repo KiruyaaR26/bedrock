@@ -6,7 +6,7 @@ feat:
 meta:
   file: "fastfetch.png"
   desc: "fastfetch radova"
-draft: true
+draft: false
 title: "رادوفا تخصص شعار Fastfetch بتصميم ASCII باللون الأحمر"
 terms: "الطرفية"
 issue:

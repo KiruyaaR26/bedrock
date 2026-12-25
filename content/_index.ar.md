@@ -113,5 +113,5 @@ feat_2:
           stat: false
           desc: استخدم صور نظام جاهزة لتسهيل التثبيت واستعادة الجهاز في غضون دقائق.
 
-description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
+description: "No Single Blueprint Fits Every Need. Trying Hard At The Freedom Layer."
 ---

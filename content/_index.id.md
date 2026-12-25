@@ -114,5 +114,5 @@ feat_2:
           desc: Gunakan image sistem siap pakai untuk mempermudah instalasi dan pemulihan perangkat dalam hitungan menit.
 
     
-description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
+description: "No Single Blueprint Fits Every Need. Trying Hard At The Freedom Layer."
 ---
