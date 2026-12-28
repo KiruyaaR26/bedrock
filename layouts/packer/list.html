@@ -1,0 +1,40 @@
+{{- define "inline_head" -}}
+
+    {{- with resources.Get "script/modul/packer/list-head.scss" -}}
+        {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
+        {{ $css := . | css.Sass $opt }}
+        <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
+    {{- end -}}
+
+{{- end -}}
+
+
+{{- define "inline_main" -}}
+
+    <main class="events">
+
+     
+    </main>
+    
+{{- end -}}
+
+
+{{- define "inline_foot" -}}
+
+    {{- with resources.Get "script/parent/events/defe.scss" -}}
+        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/events.css" "outputStyle" "compressed" -}}
+        {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
+        <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+    {{ end }}
+
+    {{- with resources.Get "script/model/events/defe.js" -}}
+       
+        {{- $jsx := . -}}
+        {{- if hugo.IsProduction -}}
+        {{- $jsx = . | minify | fingerprint -}}
+        {{- end -}}
+        <script id="jsx-core" src="{{ $jsx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $jsx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
+    {{- end -}}
+
+
+{{- end -}}
