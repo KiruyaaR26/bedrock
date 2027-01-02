@@ -18,7 +18,9 @@ heros:
         link: https://test.com 
     init: init 5
     peel: documentation
-    desc: Jelajahi pusat dokumentasi Radova yang mencakup seluruh chapter dengan berbagai panduan, tutorial, konfigurasi, dan referensi. Temukan petunjuk penggunaan, penjelasan fitur, serta informasi teknis yang membantu Anda memahami sistem dan mengeksplorasi setiap chapter secara lebih mendalam.
+    desc: Easy-to-follow practical guides, from basic setup to daily usage tips on Radova Linux.
 description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
 ---
 
+
+Lorem
